@@ -2,7 +2,7 @@ name := "fpinscala"
 
 ThisBuild / scalaVersion := "3.10.1"
 
-ThisBuild / githubWorkflowBuild := Seq(WorkflowStep.Sbt(name = Some("Build project"), commands = List("test:compile")))
+ThisBuild / githubWorkflowBuild := Seq(WorkflowStep.Sbt(name = Some("Build project"), commands = List("Test / compile")))
 
 ThisBuild / githubWorkflowJavaVersions := Seq(JavaSpec.temurin("25"))
 
